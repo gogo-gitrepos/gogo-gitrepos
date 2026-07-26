@@ -40,7 +40,7 @@ I'm a **QA Tester** who fell in love with the *building* side of software — so
 | Project | Description |
 | :--- | :--- |
 | 📚 **codexiabooks.com** | A TypeScript project powering my books platform |
-| 🔁 **RepriceLab** | A TypeScript tool for smart repricing experiments |
+| 🔁 **RepriceLab.com** | A TypeScript tool for smart repricing experiments |
 
 > More projects on the way as I keep learning and shipping. 🛠️
 
