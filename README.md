@@ -49,7 +49,7 @@ I'm a **QA Tester** who fell in love with the *building* side of software — so
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gogo-gitrepos&show_icons=true&theme=default&hide_border=true" alt="Gökhan's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=gogo-gitrepos&show_icons=true&theme=default&hide_border=true&count_private=true&cache_seconds=1800" alt="Gökhan's GitHub stats" />
 </p>
 
 <p align="center">
